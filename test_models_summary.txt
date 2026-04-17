@@ -1,0 +1,27 @@
+Evaluation Summary
+epochs=3000
+
+Success Statistics
+success_count=2563/3000
+success_rate=0.854333
+
+Reward Statistics
+mean_reward=378.957007
+min_reward=-2526.979086
+min_reward_epoch_line=epoch 325/3000 | steps=500/500 | start_cube=[0.0000, 0.0000, 0.9200] | end_cube=[0.0001, -0.0003, 0.9199] 
+| lift_delta=0.0000 | success=False | reward=-2526.979
+max_reward=5791.603685
+max_reward_epoch_line=epoch 1465/3000 | steps=500/500 | start_cube=[0.0000, 0.0000, 0.9200] | end_cube=[-0.0001, -0.0064, 1.0071] 
+| lift_delta=0.0874 | success=True | reward=5791.604
+
+Cube Position Statistics
+mean_start_cube_pos=[0.0000, 0.0000, 0.9200]
+mean_end_cube_pos=[-0.0001, 0.0006, 1.0079]
+highest_end_cube_pos=[-0.0006, 0.0048, 1.0281]
+highest_end_cube_z=1.0281
+highest_end_cube_epoch_line=epoch 1850/3000 | steps=76/500 | start_cube=[0.0000, 0.0000, 0.9200] | end_cube=[-0.0006, 0.0048, 1.0281] 
+| lift_delta=0.1081 | success=True | reward=370.253
+lowest_end_cube_pos=[0.0003, -0.0024, 0.9199]
+lowest_end_cube_z=0.9199
+lowest_end_cube_epoch_line=epoch 721/3000 | steps=500/500 | start_cube=[0.0000, 0.0000, 0.9200] | end_cube=[0.0003, -0.0024, 0.9199] 
+| lift_delta=0.0002 | success=False | reward=-727.871
