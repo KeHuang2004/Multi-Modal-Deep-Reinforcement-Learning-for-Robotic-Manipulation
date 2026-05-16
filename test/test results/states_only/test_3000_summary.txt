@@ -1,0 +1,32 @@
+test_3000_results.csv Summary (states_only)
+csv_path: C:\Users\KeHua\temp\COMP390\CA3 Code Archive\v30\test\test results\states_only\test_3000_results.csv
+total_episodes: 3000
+success_count: 1816
+success_rate: 0.6053
+
+Return stats:
+  mean: 519.3412
+  median(p50): 620.4468
+  p90: 658.4190
+  p99: 671.2918
+  min: 221.8465
+  max: 678.2939
+
+Step stats:
+  mean: 400.00
+  median(p50): 400.00
+  p90: 400.00
+  p99: 400.00
+  min: 400
+  max: 400
+
+Stage counts:
+  lifting: 1821
+  reaching: 1179
+
+Final EEF z stats:
+  mean: 1.1615
+  p10: 0.9271
+  p50: 1.3063
+  p90: 1.3194
+

@@ -1,0 +1,6 @@
+{
+  "model_name": "train_vision_states",
+  "model_save_path": ".",
+  "save_checkpoints": true,
+  "save_interrupted": true
+}

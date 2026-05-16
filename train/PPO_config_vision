@@ -1,0 +1,19 @@
+{
+  "seed": 42,
+  "num_envs": 8,
+  "vec_env_type": "subproc",
+  "subproc_start_method": "spawn",
+  "rollout_steps": 256,
+  "episode_steps": 400,
+  "total_timesteps": 600000,
+  "batch_size": 256,
+  "learning_rate": 0.0003,
+  "n_epochs": 10,
+  "gamma": 0.99,
+  "gae_lambda": 0.95,
+  "ent_coef": 0.0,
+  "vf_coef": 0.5,
+  "max_grad_norm": 0.5,
+  "clip_range": 0.2,
+  "target_kl": 0.03
+}
