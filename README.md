@@ -1,5 +1,7 @@
 ﻿# CA3 v30
 
+**English** · [简体中文](README.zh.md)
+
 This project trains and evaluates a staged Panda manipulation policy:
 
 `reaching -> grasping -> lifting`
