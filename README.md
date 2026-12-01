@@ -1,7 +1,5 @@
 ﻿# Multi-Modal Deep Reinforcement Learning for Robotic Manipulation
 
-**English** · [简体中文](README.zh.md)
-
 A Franka Panda arm learns to pick up a cube in [robosuite](https://robosuite.ai/). The task is split into three stages, and one PPO policy ([Stable-Baselines3](https://stable-baselines3.readthedocs.io/)) is trained across them:
 
 `reaching -> grasping -> lifting`
@@ -27,7 +25,7 @@ The trained policies (`python run_models.py`, add `-vision` for the vision polic
 ## Project Structure
 
 ```text
-v30/
+.
 ├─ env/
 │  ├─ reset.py
 │  └─ objects/
