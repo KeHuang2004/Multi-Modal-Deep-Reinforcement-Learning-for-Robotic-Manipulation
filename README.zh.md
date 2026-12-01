@@ -1,16 +1,25 @@
-# CA3 v30
+# 面向机器人操作的多模态深度强化学习
 
 [English](README.md) · **简体中文**
 
-本项目训练并评估一个分阶段的 Panda 机械臂操作策略：
+让 Franka Panda 机械臂在 [robosuite](https://robosuite.ai/) 仿真中学会抓起方块。任务分为三个阶段，用一个 PPO 策略（[Stable-Baselines3](https://stable-baselines3.readthedocs.io/)）贯穿训练：
 
 `接近（reaching） -> 抓取（grasping） -> 抬升（lifting）`
 
-运行 `python run_env.py` 查看基础环境：
+策略有两个版本：
+
+| 版本 | 观测 | 策略 |
+| --- | --- | --- |
+| 仅状态 | 关节、末端执行器、方块和夹爪的状态向量 | `MlpPolicy` |
+| 视觉（多模态） | 状态向量 + 手眼相机 RGB-D 图像（`4 x H x W`） | 带 CNN 特征提取器的 `MultiInputPolicy` |
+
+## 演示
+
+基础环境（`python run_env.py`）：
 
 ![1778915957274](image/README/1778915957274.png)
 
-运行 `python run_models.py` 查看机器人的执行效果（加 `-vision` 为视觉版本）：
+训练好的策略（`python run_models.py`，加 `-vision` 运行视觉版本）：
 
 ![1778916406208](image/README/1778916406208.gif)
 ![1778916998943](image/README/1778916998943.gif)

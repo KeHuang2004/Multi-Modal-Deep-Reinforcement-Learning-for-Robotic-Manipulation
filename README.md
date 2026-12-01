@@ -1,16 +1,25 @@
-﻿# CA3 v30
+﻿# Multi-Modal Deep Reinforcement Learning for Robotic Manipulation
 
 **English** · [简体中文](README.zh.md)
 
-This project trains and evaluates a staged Panda manipulation policy:
+A Franka Panda arm learns to pick up a cube in [robosuite](https://robosuite.ai/). The task is split into three stages, and one PPO policy ([Stable-Baselines3](https://stable-baselines3.readthedocs.io/)) is trained across them:
 
 `reaching -> grasping -> lifting`
 
-python run_env.py to see how is the  basic env look like
+The policy comes in two variants:
+
+| Variant | Observation | Policy |
+| --- | --- | --- |
+| State-only | Joint, end-effector, cube and gripper state vector | `MlpPolicy` |
+| Vision (multimodal) | State vector + eye-in-hand RGB-D image (`4 x H x W`) | `MultiInputPolicy` with a CNN feature extractor |
+
+## Demo
+
+The base environment (`python run_env.py`):
 
 ![1778915957274](image/README/1778915957274.png)
 
-python run_models.py to see how the robot works （-vision is the vision version）
+The trained policies (`python run_models.py`, add `-vision` for the vision policy):
 
 ![1778916406208](image/README/1778916406208.gif)
 ![1778916998943](image/README/1778916998943.gif)
